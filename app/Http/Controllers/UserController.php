@@ -220,5 +220,11 @@ public function employee_dashboard()
         return view('employee.employee_change_password');
     }
 
+        public function ec()
+    {
+        return view('ec');
+    }
+
+
 
 }

@@ -5,10 +5,12 @@ use App\Http\Controllers\UserController;
 use App\Http\Controllers\AttendanceController;
 use App\Http\Controllers\LeaveController;
 use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Auth;
 
 
 Route::get('/', function () {return view('index');});
+
+Route::get('/employee.check',[UserController::class, 'ec'])->name('employee.check');
 
 Route::get('/login',[UserController::class, 'login'])->name('login');
 

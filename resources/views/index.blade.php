@@ -119,6 +119,7 @@
             <ul class="navbar-nav ms-auto align-items-center">
                 <li class="nav-item"><a class="nav-link fw-medium px-3" href="#about">About</a></li>
                 <li class="nav-item"><a class="nav-link fw-medium px-3" href="#contact">Contact</a></li>
+                <li class="nav-item"><a class="nav-link fw-medium px-3" href="{{ route('employee.check') }}">Check</a></li>
                 <li class="nav-item ms-lg-2">
                     <a class="nav-link btn btn-primary text-white rounded-pill px-4 shadow-sm" href="{{ route('login') }}">
                         Login <i class="bi bi-arrow-right-short"></i>
